@@ -1,0 +1,384 @@
+{
+  "products": [
+    {
+      "id": "2-track-sliding-window",
+      "name": "2 Track Sliding Window",
+      "category": "Windows",
+      "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80",
+      "description": "An elegant, space-saving design perfect for modern spaces requiring clean ventilation and panoramic views with ultra-smooth sliding motion.",
+      "features": ["Smooth Sliding", "Excellent Water Tightness", "Anti-Lift Blocks for High Security", "Dust & Mosquito Mesh Compatible"],
+      "specifications": {
+        "Profile Width": "60mm",
+        "Glass Capacity": "4mm to 19mm Single or Double Glazed",
+        "Reinforcement": "Galvanized Steel 1.2mm - 2.0mm",
+        "Max Frame Width": "2400mm",
+        "Max Frame Height": "2400mm"
+      },
+      "glassOptions": ["Clear Glass", "Toughened Safety Glass", "DGU (Double Glazed Unit)", "Reflective Glass"],
+      "hardware": ["Crescent Lock", "Touch Lock", "Heavy Duty Tandem Brass Rollers", "EPDM Co-extruded Gaskets"],
+      "colours": ["White", "Golden Oak", "Walnut", "Anthracite Grey"],
+      "applications": ["High-rise balconies", "Living rooms", "Bedrooms", "Patios"],
+      "basePriceFactor": 450
+    },
+    {
+      "id": "2-5-track-sliding-window",
+      "name": "2.5 Track Sliding Window",
+      "category": "Windows",
+      "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80",
+      "description": "Engineered with an additional dedicated track for stainless steel or nylon mesh screens, providing insect-free fresh air at all times.",
+      "features": ["Dedicated Mesh Track", "Silent Rollers", "Interlocking Drainage System", "Weather-resistant Woolpile Seals"],
+      "specifications": {
+        "Profile Width": "88mm",
+        "Glass Capacity": "5mm to 20mm Single/Double",
+        "Reinforcement": "Full Chamber Steel Support",
+        "Max Frame Width": "3000mm",
+        "Max Frame Height": "2400mm"
+      },
+      "glassOptions": ["Clear Glass", "DGU Soundproof Glass", "Frosted Glass", "Low-E Tinted"],
+      "hardware": ["Multi-point Locks", "Pop-up Handle", "Adjustable Rollers", "Mesh Tensioners"],
+      "colours": ["White", "Golden Oak", "Walnut", "Dark Oak", "Black"],
+      "applications": ["Residential bedrooms", "Kitchen ventilation windows", "Garden-facing rooms"],
+      "basePriceFactor": 520
+    },
+    {
+      "id": "3-track-sliding-window",
+      "name": "3 Track Sliding Window",
+      "category": "Windows",
+      "image": "https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=800&q=80",
+      "description": "Allows two-thirds of the window to slide open, offering grand expansive openings, heavy wind-load resistance, and maximum fresh air flow.",
+      "features": ["66% Clear Opening Area", "High Wind Pressure Rating", "Internal Water Drainage Rails", "Multi-point Security Locking"],
+      "specifications": {
+        "Profile Width": "112mm",
+        "Glass Capacity": "6mm to 24mm DGU",
+        "Reinforcement": "High Tensile Galvanized Steel",
+        "Max Frame Width": "3600mm",
+        "Max Frame Height": "2600mm"
+      },
+      "glassOptions": ["Toughened Glass", "Acoustic Double Glazed", "Reflective Blue-Green", "Frosted Designer"],
+      "hardware": ["Flush Handles", "Euro-groove Multi-locks", "Tandem Steel Rollers", "Anti-dust Woolpiles"],
+      "colours": ["White", "Golden Oak", "Walnut", "Anthracite Grey", "Black"],
+      "applications": ["Luxury Penthouses", "Wide Living Room Balconies", "Hotel Suites", "Villas"],
+      "basePriceFactor": 580
+    },
+    {
+      "id": "casement-window",
+      "name": "Casement Window",
+      "category": "Windows",
+      "image": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=800&q=80",
+      "description": "Traditional open-out windows designed to maximize airflow, providing unmatched air-tightness, thermal insulation, and security.",
+      "features": ["95%+ Air Tightness", "Max Heat & Sound Insulation", "Friction Stay Support", "Double-seal Compression Gaskets"],
+      "specifications": {
+        "Profile Width": "60mm",
+        "Glass Capacity": "4mm to 24mm",
+        "Reinforcement": "Heavy Duty Galvanized Steel",
+        "Max Frame Width": "900mm (Single)",
+        "Max Frame Height": "1600mm (Single)"
+      },
+      "glassOptions": ["Sound Insulation Glass", "Clear Tempered Glass", "Frosted Privacy Glass", "Tinted Anti-UV"],
+      "hardware": ["Friction Hinges (stays)", "Espag Lock Gear", "Premium Handles", "EPDM Double Gaskets"],
+      "colours": ["White", "Golden Oak", "Dark Oak", "Anthracite Grey"],
+      "applications": ["Bedrooms", "Study rooms", "Alleys", "Offices demanding complete sound isolation"],
+      "basePriceFactor": 480
+    },
+    {
+      "id": "top-hung-window",
+      "name": "Top Hung Window",
+      "category": "Windows",
+      "image": "https://images.unsplash.com/photo-1585412727339-54e4bae3bbf9?auto=format&fit=crop&w=800&q=80",
+      "description": "Hinged at the top to open outwards, providing excellent ventilation and weather resistance even during light rain showers.",
+      "features": ["Rainwater Protection", "Compact Space Utility", "Friction Hinge Tension Adjustment", "Sealed Edge Lock System"],
+      "specifications": {
+        "Profile Width": "60mm",
+        "Glass Capacity": "4mm to 12mm",
+        "Reinforcement": "Steel reinforcement in Sash & Frame",
+        "Max Frame Width": "1200mm",
+        "Max Frame Height": "1200mm"
+      },
+      "glassOptions": ["Frosted Glass", "Textured Glass", "Clear Safety Glass", "Toughened Tinted"],
+      "hardware": ["Top Friction Hinge", "Cam-handle Lock", "Wind-restricting Arms", "EPDM Seals"],
+      "colours": ["White", "Anthracite Grey", "Golden Oak"],
+      "applications": ["Bathrooms", "Ventilators", "Basement rooms", "Kitchen upper vents"],
+      "basePriceFactor": 420
+    },
+    {
+      "id": "fixed-window",
+      "name": "Fixed Window",
+      "category": "Windows",
+      "image": "https://images.unsplash.com/photo-1541123437800-1bb1317badc2?auto=format&fit=crop&w=800&q=80",
+      "description": "Non-opening windows engineered for absolute panoramic viewing and maximizing natural light transmission while offering zero draft leaks.",
+      "features": ["100% Leak-proof", "Maximum Light Transmission", "Zero Maintenance", "Ultra-slim Profiles"],
+      "specifications": {
+        "Profile Width": "60mm",
+        "Glass Capacity": "4mm to 32mm Triple Glazing Support",
+        "Reinforcement": "Galvanized Core Steel",
+        "Max Frame Width": "3000mm",
+        "Max Frame Height": "3000mm"
+      },
+      "glassOptions": ["Triple Glazing Unit", "Reflective Tinted Glass", "Clear Toughened Glass", "Laminated Security Glass"],
+      "hardware": ["Glazing Beads", "EPDM Internal Beads", "Structural Anchors"],
+      "colours": ["White", "Golden Oak", "Walnut", "Anthracite Grey", "Black"],
+      "applications": ["Staircase walls", "Luxury villa double-height walls", "Office building facades"],
+      "basePriceFactor": 350
+    },
+    {
+      "id": "combination-window",
+      "name": "Combination Window",
+      "category": "Windows",
+      "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80",
+      "description": "A custom architectural fusion combining sliding, fixed, and casement windows within a single frame for versatile utility and style.",
+      "features": ["Integrated Coupler System", "Customized Configuration", "Enhanced Structural Rigidity", "Dynamic Aesthetic Appeal"],
+      "specifications": {
+        "Profile Width": "60mm to 112mm coupled",
+        "Glass Capacity": "4mm to 24mm",
+        "Reinforcement": "Heavy Coupled Joint Steel Panels",
+        "Max Frame Width": "3200mm",
+        "Max Frame Height": "2400mm"
+      },
+      "glassOptions": ["Clear Glass", "DGU Acoustic Glass", "Decorative Frosted", "Reflective Glass"],
+      "hardware": ["Custom Combination Lock Joints", "Heavy Rollers", "Compression Locks"],
+      "colours": ["White", "Golden Oak", "Walnut", "Anthracite Grey"],
+      "applications": ["Large living room walls", "Feature walls", "Master suite views"],
+      "basePriceFactor": 540
+    },
+    {
+      "id": "corner-window",
+      "name": "Corner Window",
+      "category": "Windows",
+      "image": "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80",
+      "description": "Features specialized 90-degree corner joints to offer unbroken, sweeping panoramic views and flood corners with natural light.",
+      "features": ["Unbroken 90-degree Column Glass", "Striking Architectural Value", "Zero Leak Corner Joints", "Premium Structural Reinforcement"],
+      "specifications": {
+        "Profile Width": "60mm + 90-deg Coupler",
+        "Glass Capacity": "6mm to 24mm DGU",
+        "Reinforcement": "Square-section Thick Steel Girders",
+        "Max Frame Width": "2000mm per side",
+        "Max Frame Height": "2400mm"
+      },
+      "glassOptions": ["Laminated Security Glass", "Toughened Double Glazing", "Reflective Sunguard Glass"],
+      "hardware": ["Heavy Duty Corner Couplers", "Weatherproof Gaskets", "Security Lock Grips"],
+      "colours": ["White", "Golden Oak", "Anthracite Grey", "Black"],
+      "applications": ["Corner bedrooms", "Modern dining areas", "Scenic villa corners"],
+      "basePriceFactor": 620
+    },
+    {
+      "id": "bay-window",
+      "name": "Bay Window",
+      "category": "Windows",
+      "image": "https://images.unsplash.com/photo-1560185007-c5ca9d2c014d?auto=format&fit=crop&w=800&q=80",
+      "description": "An elegant projecting multi-window arrangement (typically 30, 45, or 90 degrees) that expands interior space and creates cozy window seats.",
+      "features": ["Spacious Window-Seat Creation", "Multi-angle Bay Connectors", "Enhanced Room Volume", "Panoramic 180-deg Scope"],
+      "specifications": {
+        "Profile Width": "Variable with angle couplers",
+        "Glass Capacity": "5mm to 24mm DGU",
+        "Reinforcement": "Heavy Structural Steel Posts",
+        "Max Frame Width": "3600mm Span",
+        "Max Frame Height": "2100mm"
+      },
+      "glassOptions": ["Clear Glass", "DGU Soundproof", "Tinted Glass", "Low-E Glass"],
+      "hardware": ["Bay Angle Couplers", "Multi-point Lock Systems", "Custom Window Fittings"],
+      "colours": ["White", "Golden Oak", "Walnut", "Dark Oak"],
+      "applications": ["Master bedrooms", "Classic living rooms", "Study reading alcoves"],
+      "basePriceFactor": 750
+    },
+    {
+      "id": "french-window",
+      "name": "French Window",
+      "category": "Windows",
+      "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80",
+      "description": "Double casement sash windows opening outwards from the center without a central vertical pillar, delivering an absolutely clear opening.",
+      "features": ["No Central Mullion/Obstruction", "Grand European Entryway Look", "Complete In-Out Fresh Air Venting", "Double compression seal"],
+      "specifications": {
+        "Profile Width": "60mm sash and frame",
+        "Glass Capacity": "6mm to 24mm DGU",
+        "Reinforcement": "Reinforced High-tensile Metal Core",
+        "Max Frame Width": "1800mm (Double Sash)",
+        "Max Frame Height": "2400mm"
+      },
+      "glassOptions": ["Clear Toughened Glass", "Frosted Floral Design Glass", "Sound Dampening DGU", "Reflective Bronze Tint"],
+      "hardware": ["Espagnolette Locking on Master & Slave sash", "Friction Stays", "D-handles", "EPDM Dual Seals"],
+      "colours": ["White", "Golden Oak", "Walnut", "Anthracite Grey"],
+      "applications": ["Villas opening to lawns", "First-floor balcony facade", "Classic dining rooms"],
+      "basePriceFactor": 680
+    },
+    {
+      "id": "sliding-door",
+      "name": "Sliding Door",
+      "category": "Doors",
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
+      "description": "Magnificent high-performance sliding glass doors featuring a luxury low-threshold track, heavy-duty load rollers, and airtight seals.",
+      "features": ["Heavy Dynamic Load Rollers", "Low-Threshold Barrier-Free Track", "Anti-Slam Damping", "Multi-chamber Structural Profiles"],
+      "specifications": {
+        "Profile Width": "112mm to 135mm heavy-duty frame",
+        "Glass Capacity": "6mm to 30mm heavy DGU",
+        "Reinforcement": "2.5mm Thick Structural Steel",
+        "Max Door Width": "4800mm (4-panels)",
+        "Max Door Height": "3000mm"
+      },
+      "glassOptions": ["Heavy Tempered Glass", "Laminated Acoustic Glass", "DGU Argon-Filled Shield", "Low-E Double Shield"],
+      "hardware": ["Premium Touch Handle with Key Lock", "Dynamic Adjustable Brass Wheels", "Aluminium Heavy Track", "EPDM Interlocks"],
+      "colours": ["White", "Golden Oak", "Walnut", "Anthracite Grey", "Black"],
+      "applications": ["Luxury swimming pool decks", "Garden exits", "Penthouses", "Banquet halls"],
+      "basePriceFactor": 650
+    },
+    {
+      "id": "casement-door",
+      "name": "Casement Door",
+      "category": "Doors",
+      "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80",
+      "description": "High-durability open-in or open-out single/double doors with premium butt hinges, robust frame joints, and heavy-duty lock systems.",
+      "features": ["High Durability Multi-point Locks", "Robust Heavy-Duty Hinges", "Excellent Dust & Dust-Mite Blocking", "Zero Water Intrusion"],
+      "specifications": {
+        "Profile Width": "74mm heavy door sash",
+        "Glass Capacity": "6mm to 28mm",
+        "Reinforcement": "Full Perimeter Box Section Steel",
+        "Max Door Width": "1100mm (Single)",
+        "Max Door Height": "2600mm"
+      },
+      "glassOptions": ["Frosted Pattern Glass", "Clear Heavy Laminated", "DGU High-efficiency", "Tinted Safety Glass"],
+      "hardware": ["3D Adjustable Heavy Hinges", "Multi-point Security Espag Gear", "Luxury Cylinder Key Lock", "EPDM Seal Double Compression"],
+      "colours": ["White", "Golden Oak", "Walnut", "Dark Oak", "Anthracite Grey"],
+      "applications": ["Main entrances", "Patio doors", "Office doors", "Store entrances"],
+      "basePriceFactor": 590
+    },
+    {
+      "id": "bathroom-door",
+      "name": "Bathroom Door",
+      "category": "Doors",
+      "image": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=800&q=80",
+      "description": "Waterproof, damp-proof, and corrosion-resistant uPVC doors featuring premium frosted glass for complete privacy and style.",
+      "features": ["100% Waterproof & Termite-proof", "Privacy Frosted Glass", "Anti-Corrosion Metal Screws", "Bottom Threshold Water Sealer"],
+      "specifications": {
+        "Profile Width": "60mm door frame",
+        "Glass Capacity": "4mm to 12mm frosted/textured",
+        "Reinforcement": "Corrosion-protected Galvanized Steel",
+        "Max Door Width": "900mm",
+        "Max Door Height": "2100mm"
+      },
+      "glassOptions": ["Frosted Satin Glass", "Acid-etched Privacy Glass", "Opaque White Glass", "Textured Bamboo/Ice Glass"],
+      "hardware": ["Waterproof Cylinder Handle Lock", "Stainless Steel SS-304 Hinges", "EPDM Seals", "Bottom Drip Deflector"],
+      "colours": ["White", "Golden Oak", "Anthracite Grey"],
+      "applications": ["Bathrooms", "Restrooms", "Steam rooms", "Laundry areas"],
+      "basePriceFactor": 480
+    },
+    {
+      "id": "folding-door",
+      "name": "Folding Door",
+      "category": "Doors",
+      "image": "https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=800&q=80",
+      "description": "Often called Bifold doors, these slide and fold seamlessly to stack at one end, completely merging indoor and outdoor living zones.",
+      "features": ["Complete 98% Clear Opening Area", "Seamless Concertina Action", "Heavy Weight Carriage Roller Assembly", "Perfect Dual-Seal Thermal Gaskets"],
+      "specifications": {
+        "Profile Width": "74mm heavy duty folding sash",
+        "Glass Capacity": "6mm to 28mm DGU",
+        "Reinforcement": "Full Heavy Box-reinforcement Steel Cores",
+        "Max Door Width": "6000mm (Up to 7 panels)",
+        "Max Door Height": "2800mm"
+      },
+      "glassOptions": ["Heavy Duty Acoustic DGU", "Laminated Security Glass", "Clear Tempered Glass", "Self-cleaning Sunguard Glass"],
+      "hardware": ["Concertina Track & Bottom Guide", "Heavy Structural Hinges", "Fold-stack Anchor Hasp", "Multi-point Compression Espag"],
+      "colours": ["White", "Golden Oak", "Anthracite Grey", "Black"],
+      "applications": ["Luxury villas leading to lawns", "Hotel terraces", "Showrooms", "Penthouse lounges"],
+      "basePriceFactor": 950
+    },
+    {
+      "id": "upvc-partition",
+      "name": "uPVC Partition",
+      "category": "Doors",
+      "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80",
+      "description": "Elegant partition systems for homes and corporate spaces, delivering superior soundproofing, fire-retardant properties, and absolute aesthetics.",
+      "features": ["Sound Insulation Rating up to 45dB", "Fire Retardant Class-1", "Robust Structural Pillars", "Zero Termite & Maintenance Costs"],
+      "specifications": {
+        "Profile Width": "60mm to 112mm partition frame",
+        "Glass Capacity": "5mm to 32mm Triple glass/Board compatible",
+        "Reinforcement": "Heavy Duty Internal Box Steel Panels",
+        "Max Height": "3600mm",
+        "Max Width": "Custom Modular Span"
+      },
+      "glassOptions": ["Double Glazed unit for extreme privacy", "Acoustic PVB Laminated Glass", "Frosted/Opaque glass Panels", "Solid uPVC Infill Panels"],
+      "hardware": ["Heavy Duty Couplers", "Anchor Mounting Joints", "Premium Glazing Seals"],
+      "colours": ["White", "Anthracite Grey", "Black"],
+      "applications": ["Office cabin separators", "Conference halls", "Residential room dividers", "Clinics & hospital wards"],
+      "basePriceFactor": 380
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-1",
+      "title": "Luxury Villa Living Room Windows",
+      "category": "Villa",
+      "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "gal-2",
+      "title": "Modern Penthouse Sliding Balcony Doors",
+      "category": "Residential",
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "gal-3",
+      "title": "Premium Corporate Office Partition Work",
+      "category": "Commercial",
+      "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "gal-4",
+      "title": "Eco-insulated Casement Window Installation",
+      "category": "Residential",
+      "image": "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "gal-5",
+      "title": "Deluxe Hotel Suite French Glazed Doors",
+      "category": "Hotel",
+      "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "id": "gal-6",
+      "title": "Frosted uPVC Bath Partition Cabin",
+      "category": "Hospital",
+      "image": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1200&q=80"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "title": "The Grand Oberoi Villa",
+      "location": "Jaipur Road, Sujangarh",
+      "beforeImage": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80",
+      "afterImage": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80",
+      "review": "Replaced our rusty iron windows with Sujla's Golden Oak 3-Track Sliders. Absolutely soundproof and handles severe Rajasthani sandstorms flawlessly!",
+      "clientName": "Devendra Sharma",
+      "rating": 5
+    },
+    {
+      "id": "proj-2",
+      "title": "Astra Corporate Park Office",
+      "location": "Ladnun Bypass, Churu",
+      "beforeImage": "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80",
+      "afterImage": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80",
+      "review": "The Sound isolation is fantastic. We chose Anthracite Grey Partitions which completely changed our workspace aesthetic. Absolute luxury!",
+      "clientName": "Jitendra Singh",
+      "rating": 5
+    }
+  ],
+  "enquiries": [],
+  "quotations": [],
+  "colours": [
+    { "name": "White", "hex": "#FFFFFF", "type": "Solid", "descr": "Classic pristine gloss white, clean and timeless." },
+    { "name": "Golden Oak", "hex": "#B58A3D", "type": "Woodgrain", "descr": "Rich, honey-colored luxury wood texture with deep grains." },
+    { "name": "Walnut", "hex": "#5D432C", "type": "Woodgrain", "descr": "Dark, premium earthy wood grain for majestic estate doors." },
+    { "name": "Dark Oak", "hex": "#423224", "type": "Woodgrain", "descr": "Deep charcoal-tinted classic Oak texture, rustic elegance." },
+    { "name": "Mahogany", "hex": "#4D1D16", "type": "Woodgrain", "descr": "Deep reddish wood aesthetic, matching heritage furniture." },
+    { "name": "Anthracite Grey", "hex": "#3E424B", "type": "Solid Matte", "descr": "Ultra-modern, architectural dark grey finish, high design choice." },
+    { "name": "Black", "hex": "#121212", "type": "Solid Matte", "descr": "Bold, dramatic black finish for crisp minimalist silhouettes." }
+  ],
+  "settings": {
+    "phone": "9928910840",
+    "email": "Jitendrarenjp722@gmail.com",
+    "address": "Near By Phatak No.5, Ladnun Road, Sujangarh, Churu, Rajasthan, India",
+    "warrantyText": "20 Years Warranty backed by JAMEX PEARL profile engineering",
+    "catalogueUrl": "#",
+    "bannerText": "Authorized Partner of JAMEX PEARL - 20 Years Profile Warranty",
+    "companyLogo": "SUJLA uPVC"
+  }
+}

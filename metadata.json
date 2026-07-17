@@ -1,0 +1,6 @@
+{
+  "name": "SUJLA UPVC WINDOWS",
+  "description": "Premium uPVC Windows & Doors. Authorized partner of JAMEX PEARL. Crafting modern, luxury, weather-resistant, and high-performance fenestration solutions with a 20-year warranty.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
